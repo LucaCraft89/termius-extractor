@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Output files — may contain secrets
+termius_dump.txt
+termius_ssh_config
+*.bak
+
+# IDE
+.vscode/
+.idea/
